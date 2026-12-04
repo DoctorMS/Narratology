@@ -14,7 +14,7 @@ Each skill has its own folder, named after the skill, with a `SKILL.md` at its t
 
 ## Use
 
-Download a skill's folder and add it as a skill in Claude, where your settings allow. The skills rest on the theorists' published works, which are not included here.
+Download a skill's folder and add it as a skill in Claude, where your settings allow. The skills rest on the developer's interpretation of the theorists' published works, which are not included here.
 
 ## Licence
 
